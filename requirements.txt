@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+torch
+torchvision
+torchaudio
+psycopg2-binary
+black
+ruff
+pytest
